@@ -1,0 +1,174 @@
+/* =========================================================
+   TEACHMENTOR — MODULE 07
+   COMMUNICATION SKILLS
+========================================================= */
+
+.module-page {
+  min-height: 100vh;
+  padding: 35px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(236,72,153,.10), transparent 30%),
+    radial-gradient(circle at 90% 80%, rgba(168,85,247,.10), transparent 30%),
+    #f8f7fc;
+  color: #172033;
+}
+
+.module-container {
+  width: min(1150px, 100%);
+  margin: auto;
+}
+
+.module-header {
+  position: relative;
+  overflow: hidden;
+  padding: 42px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #9d174d, #db2777, #ec4899);
+  color: white;
+  box-shadow: 0 25px 60px rgba(190,24,93,.20);
+}
+
+.module-header::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: -70px;
+  bottom: -100px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+}
+
+.module-number {
+  display: inline-flex;
+  padding: 7px 13px;
+  border-radius: 50px;
+  background: rgba(255,255,255,.15);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.module-header h1 {
+  margin: 18px 0 10px;
+  font-size: clamp(28px, 5vw, 45px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.module-header p {
+  max-width: 720px;
+  line-height: 1.8;
+  color: rgba(255,255,255,.88);
+}
+
+.module-content {
+  display: grid;
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.lesson-card {
+  padding: 30px;
+  background: white;
+  border-radius: 23px;
+  border: 1px solid #ece7ef;
+  box-shadow: 0 12px 35px rgba(15,23,42,.06);
+  transition: .25s ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(15,23,42,.10);
+}
+
+.lesson-card h2 {
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.lesson-card p {
+  color: #667085;
+  line-height: 1.8;
+}
+
+.lesson-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.lesson-list li {
+  padding: 16px;
+  border-radius: 14px;
+  background: #fff7fb;
+  border: 1px solid #fce7f3;
+  line-height: 1.6;
+}
+
+.quiz-section {
+  padding: 32px;
+  background: white;
+  border-radius: 26px;
+  border: 1px solid #ece7ef;
+  box-shadow: 0 15px 40px rgba(15,23,42,.07);
+}
+
+.quiz-question {
+  margin-top: 22px;
+  padding: 23px;
+  border-radius: 18px;
+  background: #fff8fc;
+  border: 1px solid #fce7f3;
+}
+
+.quiz-question h3 {
+  line-height: 1.6;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 12px;
+}
+
+.quiz-option {
+  padding: 16px;
+  text-align: left;
+  border-radius: 14px;
+  border: 1px solid #e1e4ea;
+  background: white;
+  cursor: pointer;
+  color: #475467;
+  transition: .2s;
+}
+
+.quiz-option:hover {
+  border-color: #db2777;
+  background: #fff5fa;
+}
+
+.quiz-button {
+  margin-top: 25px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(135deg,#be185d,#ec4899);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .module-page {
+    padding: 18px;
+  }
+
+  .module-header {
+    padding: 28px 22px;
+  }
+
+  .lesson-card,
+  .quiz-section {
+    padding: 22px;
+  }
+}

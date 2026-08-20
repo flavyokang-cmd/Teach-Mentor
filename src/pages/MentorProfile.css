@@ -1,0 +1,366 @@
+.mentor-profile-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.mentor-topbar {
+  height: 72px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mentor-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+}
+
+.mentor-brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mentor-profile-container {
+  width: min(1100px, 92%);
+  margin: auto;
+  padding: 45px 0 70px;
+}
+
+.mentor-hero {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 10px 35px rgba(20, 30, 60, 0.07);
+}
+
+.mentor-avatar {
+  width: 135px;
+  height: 135px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #eef0ff;
+  color: #4f46e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mentor-label {
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.mentor-hero h1 {
+  margin: 8px 0;
+  font-size: clamp(28px, 5vw, 44px);
+  letter-spacing: -1px;
+}
+
+.mentor-hero h2 {
+  margin: 0 0 20px;
+  color: #667085;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.mentor-credentials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mentor-credentials span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #f5f6fa;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mentor-location {
+  margin: 18px 0;
+  padding: 15px 20px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #667085;
+  font-size: 14px;
+}
+
+.mentor-section {
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  margin-top: 22px;
+  box-shadow: 0 6px 25px rgba(20, 30, 60, 0.05);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.section-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #eef0ff;
+  color: #4f46e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-title span {
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.section-title h2 {
+  margin: 3px 0 0;
+  font-size: 24px;
+}
+
+.mentor-text {
+  color: #566176;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.mentor-text p {
+  margin: 0 0 18px;
+}
+
+.experience-card {
+  border-left: 4px solid #4f46e5;
+  background: #f8f9ff;
+  border-radius: 0 14px 14px 0;
+  padding: 25px;
+}
+
+.experience-year {
+  color: #4f46e5;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.experience-card h3 {
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+.experience-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #566176;
+  line-height: 1.9;
+}
+
+.mentor-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.mentor-stat {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(20, 30, 60, 0.05);
+}
+
+.mentor-stat div {
+  color: #4f46e5;
+  margin-bottom: 10px;
+}
+
+.mentor-stat strong {
+  display: block;
+  font-size: 27px;
+}
+
+.mentor-stat span {
+  color: #7a8498;
+  font-size: 13px;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.expertise-item {
+  padding: 17px;
+  background: #f8f9fc;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #39445a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.expertise-item svg {
+  color: #4f46e5;
+  flex-shrink: 0;
+}
+
+.mentorship-card {
+  margin-top: 25px;
+  background: #171c35;
+  color: white;
+  border-radius: 22px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.mentorship-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mentorship-content {
+  flex: 1;
+}
+
+.mentorship-content span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  opacity: 0.7;
+}
+
+.mentorship-content h2 {
+  margin: 5px 0 8px;
+}
+
+.mentorship-content p {
+  color: #c5cada;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.mentorship-content strong {
+  font-size: 19px;
+}
+
+.mentorship-card button {
+  border: none;
+  background: white;
+  color: #171c35;
+  padding: 13px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .mentor-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mentor-credentials {
+    justify-content: center;
+  }
+
+  .mentor-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mentorship-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .mentor-profile-container {
+    width: 94%;
+    padding-top: 25px;
+  }
+
+  .mentor-hero,
+  .mentor-section {
+    padding: 22px;
+  }
+
+  .mentor-avatar {
+    width: 105px;
+    height: 105px;
+  }
+
+  .mentor-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-topbar {
+    padding: 0 4%;
+  }
+
+  .mentor-brand {
+    font-size: 16px;
+  }
+
+  .back-button {
+    font-size: 12px;
+  }
+}

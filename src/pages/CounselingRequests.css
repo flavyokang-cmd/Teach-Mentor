@@ -1,0 +1,400 @@
+.counseling-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #18263e;
+}
+
+/* SIDEBAR */
+
+.counseling-sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 245px;
+  padding: 25px 16px;
+  background: #102b5d;
+  display: flex;
+  flex-direction: column;
+}
+
+.counseling-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px 25px;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.counseling-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: #294f8c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counseling-brand strong {
+  display: block;
+  color: white;
+  font-size: 15px;
+}
+
+.counseling-brand span {
+  display: block;
+  color: #aebdd4;
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.counseling-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 28px;
+}
+
+.counseling-nav button,
+.counseling-logout {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #b9c5d8;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 11px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.counseling-nav button:hover,
+.counseling-nav button.active {
+  color: white;
+  background: #1c4280;
+}
+
+.counseling-logout {
+  margin-top: auto;
+}
+
+/* MAIN */
+
+.counseling-main {
+  margin-left: 245px;
+  padding: 40px 6%;
+}
+
+.counseling-header span {
+  color: #315d9c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.counseling-header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.counseling-header p {
+  color: #7b8799;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* LAYOUT */
+
+.counseling-layout {
+  max-width: 1100px;
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 22px;
+}
+
+/* FORM CARD */
+
+.counseling-card {
+  background: white;
+  border: 1px solid #e1e7ef;
+  border-radius: 17px;
+  padding: 28px;
+  box-shadow: 0 12px 35px rgba(28,52,88,.05);
+}
+
+.card-title {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f4;
+  margin-bottom: 20px;
+}
+
+.card-title-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 11px;
+  background: #eaf1fc;
+  color: #173f8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-title h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.card-title p {
+  margin: 5px 0 0;
+  color: #8591a3;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.counseling-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.counseling-card label {
+  margin: 10px 0 8px;
+  color: #3e4d64;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.counseling-card select,
+.counseling-card input,
+.counseling-card textarea {
+  width: 100%;
+  border: 1px solid #dce3ec;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #26364e;
+  font-size: 12px;
+}
+
+.counseling-card select,
+.counseling-card input {
+  height: 46px;
+  padding: 0 13px;
+}
+
+.counseling-card textarea {
+  padding: 13px;
+  resize: vertical;
+}
+
+.counseling-card select:focus,
+.counseling-card input:focus,
+.counseling-card textarea:focus {
+  border-color: #173f8a;
+}
+
+.date-time-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.request-button {
+  height: 48px;
+  margin-top: 24px;
+  border: none;
+  border-radius: 9px;
+  background: #173f8a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.request-button:hover {
+  background: #12336f;
+}
+
+/* INFO */
+
+.counseling-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info-card,
+.important-note {
+  background: white;
+  border: 1px solid #e1e7ef;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.info-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #eaf1fc;
+  color: #173f8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-card h3 {
+  margin: 15px 0 8px;
+  font-size: 14px;
+}
+
+.info-card p,
+.important-note p {
+  margin: 0;
+  color: #7d899c;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.important-note {
+  background: #edf4ff;
+  border-color: #dbe8fa;
+}
+
+.important-note strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #173f8a;
+  font-size: 11px;
+}
+
+/* SUCCESS */
+
+.request-success {
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #e7f5ed;
+  color: #317658;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.request-success h2 {
+  font-size: 23px;
+  margin: 0 0 10px;
+}
+
+.request-success > p {
+  max-width: 500px;
+  margin: 0 auto;
+  color: #788599;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.request-summary {
+  max-width: 500px;
+  margin: 25px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  text-align: left;
+}
+
+.request-summary div {
+  padding: 13px;
+  border-radius: 9px;
+  background: #f7f9fc;
+}
+
+.request-summary span {
+  display: block;
+  color: #8994a5;
+  font-size: 9px;
+}
+
+.request-summary strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+.request-summary .pending {
+  color: #a0701c;
+}
+
+.back-dashboard {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #173f8a;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .counseling-sidebar {
+    width: 70px;
+  }
+
+  .counseling-brand > div:last-child,
+  .counseling-nav button,
+  .counseling-logout {
+    font-size: 0;
+  }
+
+  .counseling-brand {
+    justify-content: center;
+  }
+
+  .counseling-nav button,
+  .counseling-logout {
+    justify-content: center;
+  }
+
+  .counseling-main {
+    margin-left: 70px;
+  }
+
+  .counseling-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .counseling-main {
+    padding: 30px 4%;
+  }
+
+  .date-time-grid,
+  .request-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .counseling-card {
+    padding: 20px;
+  }
+}

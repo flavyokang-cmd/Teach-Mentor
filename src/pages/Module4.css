@@ -1,0 +1,1457 @@
+/* =====================================================
+   TEACHMENTOR - MODULE 4
+   CLASSROOM MANAGEMENT
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.module4-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(99, 102, 241, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(14, 165, 233, 0.10),
+      transparent 30%
+    ),
+    #f6f8fc;
+  color: #172033;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.module4-header {
+  height: 76px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid #e7eaf1;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+}
+
+
+/* =====================================================
+   BACK BUTTON
+   ===================================================== */
+
+.module4-back {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #5b6475;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.module4-back:hover {
+  background: #f0f2f7;
+  color: #4f46e5;
+}
+
+
+/* =====================================================
+   BRAND
+   ===================================================== */
+
+.module4-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.module4-logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #6366f1
+  );
+
+  box-shadow:
+    0 8px 22px rgba(79, 70, 229, 0.25);
+}
+
+.module4-brand strong {
+  display: block;
+  font-size: 15px;
+  color: #182033;
+}
+
+.module4-brand span {
+  display: block;
+  font-size: 11px;
+  color: #8a91a1;
+  margin-top: 2px;
+}
+
+
+/* =====================================================
+   MAIN
+   ===================================================== */
+
+.module4-main {
+  width: min(1050px, 92%);
+  margin: 0 auto;
+  padding: 55px 0 80px;
+}
+
+
+/* =====================================================
+   MODULE TITLE
+   ===================================================== */
+
+.module4-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.module4-title > div:first-child > span {
+  display: inline-block;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+
+  color: #6366f1;
+
+  margin-bottom: 10px;
+}
+
+.module4-title h1 {
+  margin: 0;
+
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+
+  color: #151b2c;
+}
+
+.module4-title p {
+  max-width: 680px;
+
+  margin: 14px 0 0;
+
+  color: #737c8e;
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   MODULE STATUS
+   ===================================================== */
+
+.module4-status {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 11px 15px;
+
+  border-radius: 12px;
+
+  background: white;
+
+  border: 1px solid #e5e8ef;
+
+  color: #636b7c;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow:
+    0 5px 20px rgba(24, 32, 51, 0.04);
+}
+
+
+/* =====================================================
+   LESSON PROGRESS
+   ===================================================== */
+
+.module4-progress {
+  background: white;
+
+  border: 1px solid #e7eaf1;
+
+  border-radius: 16px;
+
+  padding: 18px 20px;
+
+  margin-bottom: 24px;
+
+  box-shadow:
+    0 8px 25px rgba(20, 30, 50, 0.04);
+}
+
+.module4-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 10px;
+
+  color: #737c8e;
+
+  font-size: 13px;
+}
+
+.module4-progress-header strong {
+  color: #4f46e5;
+}
+
+.module4-progress-bar {
+  width: 100%;
+  height: 8px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: #edf0f5;
+}
+
+.module4-progress-bar > div {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: linear-gradient(
+    90deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  transition: width 0.4s ease;
+}
+
+
+/* =====================================================
+   LESSON CARD
+   ===================================================== */
+
+.lesson-card {
+  position: relative;
+
+  background: white;
+
+  border: 1px solid #e7eaf1;
+
+  border-radius: 22px;
+
+  padding: 42px 45px 30px;
+
+  box-shadow:
+    0 18px 50px rgba(30, 41, 59, 0.07);
+
+  overflow: hidden;
+}
+
+.lesson-card::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 5px;
+  height: 100%;
+
+  background: linear-gradient(
+    180deg,
+    #4f46e5,
+    #7c3aed
+  );
+}
+
+
+/* =====================================================
+   LESSON NUMBER
+   ===================================================== */
+
+.lesson-number {
+  position: absolute;
+
+  right: 38px;
+  top: 25px;
+
+  font-size: 54px;
+  font-weight: 900;
+
+  color: #f0f1f7;
+
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+
+/* =====================================================
+   LESSON CONTENT
+   ===================================================== */
+
+.lesson-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 850px;
+}
+
+.lesson-label {
+  display: inline-block;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 1.5px;
+
+  color: #6366f1;
+
+  margin-bottom: 10px;
+}
+
+.lesson-content h2 {
+  margin: 0 0 22px;
+
+  font-size: 30px;
+
+  letter-spacing: -0.8px;
+
+  color: #171d2d;
+}
+
+.lesson-text {
+  color: #5f6879;
+
+  font-size: 15px;
+
+  line-height: 1.85;
+}
+
+.lesson-text p {
+  margin: 0 0 18px;
+}
+
+.lesson-text ul {
+  margin: 8px 0 22px;
+
+  padding-left: 22px;
+}
+
+.lesson-text li {
+  margin-bottom: 10px;
+}
+
+
+/* =====================================================
+   LESSON HIGHLIGHT
+   ===================================================== */
+
+.lesson-highlight {
+  margin-top: 24px;
+
+  padding: 18px 20px;
+
+  border-radius: 14px;
+
+  background: #f4f3ff;
+
+  border: 1px solid #e5e2ff;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.lesson-highlight strong {
+  color: #4f46e5;
+
+  font-size: 13px;
+}
+
+.lesson-highlight span {
+  color: #626b7b;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   LESSON POINTS
+   ===================================================== */
+
+.lesson-points {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.lesson-points div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 13px 15px;
+
+  background: #f8f9fc;
+
+  border: 1px solid #e9ebf1;
+
+  border-radius: 11px;
+
+  color: #50596a;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.lesson-points div:hover {
+  background: #f4f3ff;
+
+  border-color: #ddd9ff;
+
+  transform: translateY(-1px);
+}
+
+.lesson-points svg {
+  color: #22a06b;
+
+  flex-shrink: 0;
+}
+
+
+/* =====================================================
+   LESSON NAVIGATION
+   ===================================================== */
+
+.lesson-navigation {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 15px;
+
+  border-top: 1px solid #edf0f4;
+
+  margin-top: 35px;
+
+  padding-top: 24px;
+}
+
+.lesson-previous,
+.lesson-next {
+  min-height: 44px;
+
+  border-radius: 11px;
+
+  padding: 0 17px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+
+/* PREVIOUS */
+
+.lesson-previous {
+  background: white;
+
+  border: 1px solid #dfe3eb;
+
+  color: #60697a;
+}
+
+.lesson-previous:hover:not(:disabled) {
+  border-color: #bfc4d0;
+
+  background: #f8f9fc;
+
+  transform: translateY(-1px);
+}
+
+.lesson-previous:disabled {
+  opacity: 0.4;
+
+  cursor: not-allowed;
+}
+
+
+/* NEXT */
+
+.lesson-next {
+  border: none;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #6366f1
+  );
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.2);
+}
+
+.lesson-next:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 11px 25px rgba(79, 70, 229, 0.27);
+}
+
+
+/* =====================================================
+   FINAL LESSON NOTE
+   ===================================================== */
+
+.module4-note {
+  margin-top: 18px;
+
+  padding: 15px 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border-radius: 13px;
+
+  background: #fffdf3;
+
+  border: 1px solid #f1e7b8;
+
+  color: #756a3d;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+.module4-note svg {
+  flex-shrink: 0;
+
+  color: #b28a00;
+}
+
+
+/* =====================================================
+   QUIZ CARD
+   ===================================================== */
+
+.quiz-card {
+  background: white;
+
+  border: 1px solid #e7eaf1;
+
+  border-radius: 22px;
+
+  padding: 45px;
+
+  box-shadow:
+    0 18px 50px rgba(30, 41, 59, 0.07);
+}
+
+
+/* QUIZ ICON */
+
+.quiz-icon {
+  width: 54px;
+  height: 54px;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #7c5a00;
+
+  background: #fff5d6;
+
+  margin-bottom: 20px;
+}
+
+
+/* QUIZ LABEL */
+
+.quiz-card > span {
+  display: block;
+
+  font-size: 11px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.4px;
+
+  color: #6366f1;
+
+  margin-bottom: 12px;
+}
+
+
+/* QUESTION COUNT */
+
+.quiz-question-count {
+  color: #858d9d;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  margin-bottom: 9px;
+}
+
+
+/* QUIZ PROGRESS */
+
+.quiz-progress {
+  width: 100%;
+
+  height: 7px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: #edf0f5;
+
+  margin-bottom: 27px;
+}
+
+.quiz-progress > div {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: linear-gradient(
+    90deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  transition: width 0.35s ease;
+}
+
+
+/* QUIZ QUESTION */
+
+.quiz-card h2 {
+  max-width: 800px;
+
+  margin: 0 0 28px;
+
+  color: #181e2e;
+
+  font-size: 25px;
+
+  line-height: 1.4;
+}
+
+
+/* =====================================================
+   QUIZ OPTIONS
+   ===================================================== */
+
+.quiz-options {
+  display: grid;
+
+  gap: 12px;
+}
+
+.quiz-option {
+  width: 100%;
+
+  padding: 16px 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  text-align: left;
+
+  background: #fafbfc;
+
+  border: 1px solid #e2e6ed;
+
+  border-radius: 12px;
+
+  color: #505a6c;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.quiz-option:hover {
+  border-color: #9b98ee;
+
+  background: #f7f6ff;
+
+  transform: translateY(-1px);
+}
+
+.quiz-option.selected {
+  border-color: #6366f1;
+
+  background: #f1f0ff;
+
+  color: #4f46e5;
+
+  box-shadow:
+    0 0 0 2px rgba(99, 102, 241, 0.08);
+}
+
+
+/* RADIO */
+
+.quiz-radio {
+  width: 22px;
+  height: 22px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1.5px solid #cbd0da;
+
+  background: white;
+
+  color: #4f46e5;
+
+  font-size: 12px;
+
+  font-weight: 900;
+}
+
+.quiz-option.selected .quiz-radio {
+  border-color: #6366f1;
+
+  background: #6366f1;
+
+  color: white;
+}
+
+
+/* =====================================================
+   QUIZ SUBMIT
+   ===================================================== */
+
+.quiz-submit {
+  margin-top: 25px;
+
+  min-height: 46px;
+
+  padding: 0 20px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  border: none;
+
+  border-radius: 11px;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #6366f1
+  );
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.2);
+
+  transition: 0.2s ease;
+}
+
+.quiz-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 11px 25px rgba(79, 70, 229, 0.27);
+}
+
+.quiz-submit:disabled {
+  opacity: 0.45;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+
+/* PASS MARK */
+
+.quiz-pass-info {
+  margin-top: 14px;
+
+  color: #858d9d;
+
+  font-size: 12px;
+}
+
+.quiz-pass-info strong {
+  color: #4f46e5;
+}
+
+
+/* =====================================================
+   QUIZ RESULT
+   ===================================================== */
+
+.quiz-result {
+  background: white;
+
+  border: 1px solid #e7eaf1;
+
+  border-radius: 24px;
+
+  padding: 55px 40px;
+
+  text-align: center;
+
+  box-shadow:
+    0 18px 50px rgba(30, 41, 59, 0.07);
+}
+
+.quiz-result > span {
+  display: block;
+
+  font-size: 11px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.5px;
+
+  color: #dc4c4c;
+
+  margin-bottom: 8px;
+}
+
+.quiz-result h2 {
+  margin: 8px 0 10px;
+
+  color: #171d2d;
+
+  font-size: 31px;
+}
+
+.quiz-result p {
+  margin: 8px auto;
+
+  color: #737c8e;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+.quiz-result p strong {
+  color: #4f46e5;
+}
+
+
+/* RESULT ICON */
+
+.result-icon {
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fff0f0;
+
+  font-size: 30px;
+}
+
+
+/* =====================================================
+   RESULT SCORE
+   ===================================================== */
+
+.result-score {
+  max-width: 600px;
+
+  margin: 30px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 12px;
+}
+
+.result-score div {
+  padding: 18px 12px;
+
+  border-radius: 13px;
+
+  background: #f8f9fc;
+
+  border: 1px solid #e8ebf1;
+}
+
+.result-score strong {
+  display: block;
+
+  color: #252c3d;
+
+  font-size: 20px;
+}
+
+.result-score span {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #858d9d;
+
+  font-size: 11px;
+}
+
+
+/* =====================================================
+   MODULE COMPLETED
+   ===================================================== */
+
+.module-complete {
+  text-align: center;
+
+  background: white;
+
+  border: 1px solid #e7eaf1;
+
+  border-radius: 24px;
+
+  padding: 60px 40px;
+
+  box-shadow:
+    0 18px 50px rgba(30, 41, 59, 0.07);
+}
+
+
+/* COMPLETE ICON */
+
+.complete-icon {
+  width: 76px;
+  height: 76px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e9f9f1;
+
+  color: #19a36d;
+}
+
+
+/* COMPLETE LABEL */
+
+.module-complete > span {
+  font-size: 11px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.5px;
+
+  color: #19a36d;
+}
+
+
+/* COMPLETE TITLE */
+
+.module-complete h2 {
+  margin: 10px 0;
+
+  font-size: 31px;
+
+  color: #171d2d;
+}
+
+.module-complete p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  color: #737c8e;
+
+  line-height: 1.7;
+
+  font-size: 14px;
+}
+
+
+/* =====================================================
+   COMPLETION SCORE
+   ===================================================== */
+
+.completion-score {
+  width: 150px;
+
+  margin: 28px auto;
+
+  padding: 18px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 6px;
+
+  border-radius: 16px;
+
+  background: #fff8e3;
+
+  border: 1px solid #f1e5b8;
+
+  color: #8a6b00;
+}
+
+.completion-score strong {
+  font-size: 27px;
+
+  color: #5f4a00;
+}
+
+.completion-score span {
+  font-size: 11px;
+
+  color: #8a7c55;
+}
+
+
+/* =====================================================
+   COMPLETION DETAILS
+   ===================================================== */
+
+.completion-details {
+  max-width: 600px;
+
+  margin: 32px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 12px;
+}
+
+.completion-details div {
+  padding: 18px 12px;
+
+  border-radius: 13px;
+
+  background: #f8f9fc;
+
+  border: 1px solid #e8ebf1;
+}
+
+.completion-details strong {
+  display: block;
+
+  color: #252c3d;
+
+  font-size: 15px;
+}
+
+.completion-details span {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #858d9d;
+
+  font-size: 11px;
+}
+
+
+/* =====================================================
+   RETURN BUTTON
+   ===================================================== */
+
+.complete-button {
+  min-height: 46px;
+
+  padding: 0 21px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  border: none;
+
+  border-radius: 11px;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #6366f1
+  );
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.2);
+
+  transition: 0.2s ease;
+}
+
+.complete-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 11px 25px rgba(79, 70, 229, 0.27);
+}
+
+
+/* =====================================================
+   MOBILE - TABLETS
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+  .module4-header {
+    height: auto;
+
+    min-height: 70px;
+
+    padding: 12px 5%;
+  }
+
+  .module4-brand span {
+    display: none;
+  }
+
+  .module4-main {
+    width: 92%;
+
+    padding: 35px 0 55px;
+  }
+
+  .module4-title {
+    flex-direction: column;
+
+    gap: 18px;
+  }
+
+  .module4-title h1 {
+    font-size: 31px;
+  }
+
+  .module4-status {
+    align-self: flex-start;
+  }
+
+  .lesson-card,
+  .quiz-card {
+    padding: 30px 24px;
+  }
+
+  .lesson-number {
+    font-size: 42px;
+
+    right: 22px;
+  }
+
+  .lesson-content h2 {
+    font-size: 24px;
+
+    padding-right: 35px;
+  }
+
+  .lesson-points {
+    grid-template-columns: 1fr;
+  }
+
+  .completion-details,
+  .result-score {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-result {
+    padding: 45px 25px;
+  }
+}
+
+
+/* =====================================================
+   SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 480px) {
+
+  .module4-header {
+    padding: 10px 4%;
+  }
+
+  .module4-back {
+    padding-left: 0;
+
+    font-size: 12px;
+  }
+
+  .module4-logo {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 11px;
+  }
+
+  .module4-title h1 {
+    font-size: 27px;
+  }
+
+  .module4-title p {
+    font-size: 13px;
+  }
+
+  .module4-status {
+    font-size: 12px;
+
+    padding: 9px 12px;
+  }
+
+  .lesson-card,
+  .quiz-card {
+    padding: 25px 18px;
+
+    border-radius: 17px;
+  }
+
+  .lesson-number {
+    font-size: 36px;
+
+    right: 18px;
+
+    top: 20px;
+  }
+
+  .lesson-content h2 {
+    font-size: 22px;
+
+    padding-right: 25px;
+  }
+
+  .lesson-text {
+    font-size: 14px;
+
+    line-height: 1.75;
+  }
+
+  .lesson-highlight {
+    padding: 15px 16px;
+  }
+
+  .lesson-highlight span {
+    font-size: 13px;
+  }
+
+  .lesson-navigation {
+    flex-direction: column-reverse;
+
+    align-items: stretch;
+  }
+
+  .lesson-previous,
+  .lesson-next {
+    width: 100%;
+  }
+
+  .quiz-card h2 {
+    font-size: 20px;
+  }
+
+  .quiz-option {
+    padding: 14px;
+
+    font-size: 13px;
+  }
+
+  .quiz-submit {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .quiz-result {
+    padding: 40px 18px;
+
+    border-radius: 18px;
+  }
+
+  .quiz-result h2 {
+    font-size: 26px;
+  }
+
+  .module-complete {
+    padding: 45px 20px;
+
+    border-radius: 18px;
+  }
+
+  .module-complete h2 {
+    font-size: 27px;
+  }
+
+  .completion-details {
+    grid-template-columns: 1fr;
+  }
+
+  .complete-button {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
+
+
+/* =====================================================
+   ACCESSIBILITY
+   ===================================================== */
+
+button:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.25);
+
+  outline-offset: 3px;
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+
+    transition: none !important;
+
+    animation: none !important;
+  }
+}
